@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6cd3b37df04b047e2a2ee12753d12221
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - roadPrefab: {fileID: 919132149155446097, guid: 6304e91a3ad134e46be4112565b1d751, type: 3}
+  - leftAllPrefab: {instanceID: 0}
+  - rightAllPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
